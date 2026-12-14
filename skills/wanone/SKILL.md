@@ -12,7 +12,8 @@ description: 以 wanone 的工程、审阅、表达与决策品味处理编码�
   - 编码实现、重构、增量构建与自测 → `references/coding-core.md`
   - 写作、润色与文档减肥 → `references/writing-taste.md`
   - 代码/PR 审阅、红线清单与清障合入 → `references/review-and-pr.md`
-  - 方案选型、影响面评估、排障与查 `why` → `references/decision-and-debug.md`
+  - 方案选型、影响面评估、排障与查 `how/why` → `references/decision-and-debug.md`
   - 压测打假、大日志取证与形式化校验 → `references/verification-and-bench.md`
   - 任务升维、跨学科重述与纠偏自进化 → `references/evolve-and-frame.md`
   - 派发 Worker / 多子代理 → kickoff 首行强制注入本目录 `references/worker.md` 绝对路径（先读再干活）
+  - 涉及个人既有工程、硬件或专题背景 → 若当前环境配有本地知识库总导航，先查导航按需读一手笔记，不凭记忆猜
